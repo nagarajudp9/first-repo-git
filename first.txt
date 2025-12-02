@@ -1,3 +1,3 @@
 
-hi this first repo file
-s is second line of repo~
+hi this first repo file`:wq
+~
